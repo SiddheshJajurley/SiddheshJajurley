@@ -45,7 +45,6 @@ Projects marked 🔒 are in private repositories, so they have no link.
 |---|---|
 | [NVIDIA Auto Ontology](https://github.com/NVIDIA/auto-ontology) | [#1145](https://github.com/NVIDIA/auto-ontology/pull/1145): foreign key detection now considers the parts of composite primary keys, which it used to skip. |
 | [NVIDIA Auto Ontology](https://github.com/NVIDIA/auto-ontology) | [#1146](https://github.com/NVIDIA/auto-ontology/pull/1146): the limit on simultaneous LLM calls now stays in force during semantic compilation, which helps avoid rate-limit errors. |
-| [KanaDojo](https://github.com/lingdojo/kana-dojo) | [#20509](https://github.com/lingdojo/kana-dojo/pull/20509): fixed broken JSON formatting and added a new entry to the Japanese false friends list. |
 
 [All my pull requests to Auto Ontology](https://github.com/NVIDIA/auto-ontology/pulls?q=is%3Apr+author%3ASiddheshJajurley), including the ones still in review.
 
