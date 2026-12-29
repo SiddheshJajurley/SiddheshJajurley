@@ -10,16 +10,16 @@ Projects marked 🔒 are in private repositories, so they have no link.
 |---|---|---|
 | **SecondLook** 🔒 | A camera-only drone that visits a building twice and reports what changed. Early stage, in simulation: it flies without GPS, using its own position estimate. | PX4, OpenCV, RAFT-Stereo, Docker |
 | **IncidentLens** 🔒 | An LLM agent that investigates failures in a small microservice system and reports the likely cause with evidence. In development: it named the right cause in 25 of 30 recorded faults, while my hand-written rules got all 30. | Python, MCP, Docker |
-| **DocuMind** 🔒 | Reads invoices and receipts from PDFs, scans and phone photos, and links every value to its place on the page. Anything it isn't sure about goes to a person for review. | FastAPI, PostgreSQL, Tesseract, RapidOCR, Docker |
+| [DocuMind](https://github.com/SiddheshJajurley/documind-public) | Reads invoices and receipts from PDFs, scans and phone photos, and links every value to its place on the page. Anything it isn't sure about goes to a person for review. | FastAPI, PostgreSQL, Tesseract, RapidOCR, Docker |
 
 ## Models built from scratch in PyTorch
 
 | Project | What it is | Built with |
 |---|---|---|
-| **MiniRL** 🔒 | Q-learning, DQN and PPO. PPO reaches the maximum score of 500 on CartPole with all three seeds. Includes my own platform game as a training environment. | PyTorch, Gymnasium |
-| **MiniNeRF** 🔒 | 3D reconstruction from photos: NeRF, hash grids, Gaussian splatting, and mesh export. The NeRF reaches 33.24 dB on the Lego test scene at 800×800. | PyTorch, NumPy |
-| **MiniGPT** 🔒 | A small GPT-style language model for the TinyStories dataset: tokenizer training, causal attention with rotary positions, training loop, sampling, and a key/value cache that makes generation on a CPU 2 to 8 times faster. | PyTorch |
-| **MiniRewrite** 🔒 | An encoder-decoder Transformer for rewriting text by task, tone and style. The architecture and training pipeline are complete and tested; training on real data comes next. | PyTorch |
+| [MiniRL](https://github.com/SiddheshJajurley/minirl) | Q-learning, DQN and PPO. PPO reaches the maximum score of 500 on CartPole with all three seeds. Includes my own platform game as a training environment. | PyTorch, Gymnasium |
+| [MiniNeRF](https://github.com/SiddheshJajurley/mininerf) | 3D reconstruction from photos: NeRF, hash grids, Gaussian splatting, and mesh export. The NeRF reaches 33.24 dB on the Lego test scene at 800×800. | PyTorch, NumPy |
+| [MiniGPT](https://github.com/SiddheshJajurley/minigpt) | A small GPT-style language model trained on the TinyStories dataset: tokenizer training, causal attention with rotary positions, training loop, sampling, and a key/value cache that makes generation on a CPU 2 to 8 times faster. [Try the demo](https://huggingface.co/spaces/siddheshrj/minigpt-stories). | PyTorch |
+| [MiniRewrite](https://github.com/SiddheshJajurley/transformer) | A 7.6M-parameter encoder-decoder Transformer that rewrites text by task, tone and style. [Try the demo](https://huggingface.co/spaces/siddheshrj/minirewrite-demo). | PyTorch |
 
 ## Retrieval and LLM projects
 
